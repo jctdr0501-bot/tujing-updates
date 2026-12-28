@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "versionCode": 10100,
-  "file": "tujing-v1.1.0.apk",
-  "sha256": "4f5263a92116dcf103d9d4044b4671eb8a489f302b040e90860315a2ff0f6217",
-  "size": 16557886,
-  "notes": "v1.1.0：大按鍵快捷（回家/公司/收藏/最近/歷史）、語音輸入、手機車機共用歷史、自動更新、更新日誌與圖資更新日誌、介面質感整理。",
-  "signature": "MEQCIGSEJW9kBtfqa1dXi7hZ4CY7nQW892I5w1BBmLJoop0WAiBJak0XtTMSEx+e1IMoaH/EEM9HvfZzgEsqu8pkN6SskA=="
+  "version": "1.1.3",
+  "versionCode": 10103,
+  "file": "tujing-v1.1.3.apk",
+  "sha256": "35345183119966b744a81f02509e893cb4d4fbf1423c779592bb328eac206de7",
+  "size": 16861063,
+  "notes": "v1.1.3：搜尋清單高面板不裁切、圖資去小徑綠地跳色、高架分層+3D建築開關、路線預覽2-3條、全程2D fit、定位icon、路口放大分屏、跟隨平滑heading-up、偏離線段吸附不連環重規劃、ETA完整。",
+  "signature": "MEUCIQDngONk7ghVzttSZ+k1wYE+EvOTsFnwhJvxdW4loch2lAIgKjw4du7qsbTR6RBQUxMfdVU5UpnWxY6etZWSt5LEikE="
 }
