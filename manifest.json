@@ -1,9 +1,9 @@
 {
-  "version": "1.1.3",
-  "versionCode": 10103,
-  "file": "tujing-v1.1.3.apk",
-  "sha256": "35345183119966b744a81f02509e893cb4d4fbf1423c779592bb328eac206de7",
-  "size": 16861063,
-  "notes": "v1.1.3：搜尋清單高面板不裁切、圖資去小徑綠地跳色、高架分層+3D建築開關、路線預覽2-3條、全程2D fit、定位icon、路口放大分屏、跟隨平滑heading-up、偏離線段吸附不連環重規劃、ETA完整。",
-  "signature": "MEUCIQDngONk7ghVzttSZ+k1wYE+EvOTsFnwhJvxdW4loch2lAIgKjw4du7qsbTR6RBQUxMfdVU5UpnWxY6etZWSt5LEikE="
+  "version": "1.2.0",
+  "versionCode": 10200,
+  "file": "tujing-v1.2.0.apk",
+  "sha256": "0d3c8755511618df5c82424291e9015c7aeb59c1041633906343345c79b0abcf",
+  "size": 16873351,
+  "notes": "v1.2.0：規劃偏好（避高速/避收費/最短）、路徑清單、平面高架校正、沿途搜尋；修地圖不旋轉（位移判定方向、預設行進朝上）、方向箭頭、高速沉穩配色簡化、跟隨與時速平滑、預覽fit與三條備選、模擬真的會動、最近合併、結束清目的地。",
+  "signature": "MEYCIQC3vTHCtrQlKSixPMF+wqK07wV1rEYpjA3ZDJD8DCg//gIhAP5Enm861ByymDUDwNzUKY+RkUk7CzMRfjwCuZ9GOxEB"
 }
